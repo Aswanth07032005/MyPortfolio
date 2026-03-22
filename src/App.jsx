@@ -1,6 +1,6 @@
 import "bootstrap/dist/css/bootstrap.min.css";
 import HomeContents from "./pages/HomeContents";
-import { BrowserRouter,Routes,Route } from "react-router-dom";
+import { BrowserRouter,Routes,Route, HashRouter } from "react-router-dom";
 import HomeNavbar from "./components/HomeNavbar";
 import About from "./pages/About";
 import Footer from "./components/Footer";
@@ -11,7 +11,7 @@ import Contact from "./pages/Contact";
 
 function App() {
   return (
-  <BrowserRouter>
+  <HashRouter>
   <HomeNavbar/>
   <Routes>
     <Route path="/" element={<HomeContents/>} />
@@ -22,7 +22,7 @@ function App() {
     <Route path="/contact" element={<Contact/>} />
   </Routes>
   <Footer/>
-  </BrowserRouter>
+  </HashRouter>
   
   )
 }
