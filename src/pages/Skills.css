@@ -1,0 +1,135 @@
+/* SECTION */
+.skills-section {
+  background: #ffffff;
+  padding: 100px 0;
+}
+
+/* HEADER */
+.skills-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #275da9;
+}
+
+.skills-header p {
+  color: #64748b;
+  margin-bottom: 50px;
+}
+
+/* CARD */
+.skill-card {
+  background: #f8fafc;
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  height: 100%;
+}
+
+.skill-detail-card {
+  max-width: 760px;
+}
+
+.skill-card h2,
+.skill-card h5 {
+  color: #0f172a;
+}
+
+.skill-card svg {
+  font-size: 2rem;
+  color: #275da9;
+  margin-bottom: 12px;
+}
+
+.skill-card h5 {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.skill-card p {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.skill-card-link {
+  display: block;
+}
+
+.skill-detail-content {
+  margin-top: 28px;
+}
+
+.skill-detail-block {
+  margin-bottom: 22px;
+}
+
+.skill-detail-block h5 {
+  margin-bottom: 12px;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.skill-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 10px 10px 0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(39, 93, 169, 0.1);
+  color: #275da9;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* HOVER EFFECT */
+.skill-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.hire-btn {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1d4f91 0%, #275da9 55%, #3a79d6 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff !important;
+  min-width: 160px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 28px rgba(25, 68, 130, 0.24);
+  transition: all 0.3s ease;
+}
+
+.hire-btn:hover,
+.hire-btn:focus,
+.hire-btn:active,
+.hire-btn:visited {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #245da9 0%, #2d6ec7 58%, #4c8ff0 100%) !important;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .skills-section {
+    text-align: center;
+  }
+
+  .skill-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

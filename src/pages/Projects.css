@@ -1,0 +1,198 @@
+/* SECTION */
+.projects-section {
+  background: #ffffff;
+  padding: 100px 0;
+}
+
+/* HEADER */
+.projects-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #275da9;
+}
+
+.projects-header p {
+  color: #64748b;
+  margin-bottom: 50px;
+}
+
+/* CARD */
+.project-card {
+  background: #f8fafc;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* VISUAL */
+.project-visual {
+  min-height: 190px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background:
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.2), transparent 30%),
+    linear-gradient(135deg, #12396f 0%, #275da9 55%, #4c8ff0 100%);
+  color: #ffffff;
+}
+
+.project-visual h4 {
+  margin: 12px 0 8px;
+  font-weight: 700;
+}
+
+.project-visual p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.project-label {
+  align-self: flex-start;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.16);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* CONTENT */
+.project-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-content h5 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.project-content p {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tech {
+  display: inline-flex;
+  font-size: 0.8rem;
+  background: #e2e8f0;
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: #0f172a;
+}
+
+/* BUTTONS */
+.project-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.project-buttons .btn-github,
+.project-buttons .btn-live {
+  flex: 1 1 45%;
+  min-width: 120px;
+}
+
+/* GITHUB BUTTON */
+.btn-github {
+  background: #0f172a;
+  border: none;
+  color: #fff;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.btn-github:hover {
+  background: #1e293b;
+  color: #fff;
+}
+
+/* LIVE BUTTON (gradient 🔥) */
+.btn-live {
+  background: linear-gradient(135deg, #1d4f91 0%, #275da9 55%, #3a79d6 100%);
+  border: none;
+  color: #fff;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.btn-live:hover {
+  transform: scale(1.05);
+  color: #fff;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+  .project-card {
+    flex-direction: column;
+  }
+
+  .project-content {
+    padding: 15px;
+  }
+
+  .project-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .project-buttons .btn-github,
+  .project-buttons .btn-live {
+    flex: 1 1 100%;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects-header h2 {
+    font-size: 2rem;
+  }
+
+  .projects-header p {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+  }
+
+  .project-card {
+    margin-bottom: 20px;
+  }
+
+  .project-content h5 {
+    font-size: 1.1rem;
+  }
+
+  .project-content p {
+    font-size: 0.85rem;
+  }
+}
